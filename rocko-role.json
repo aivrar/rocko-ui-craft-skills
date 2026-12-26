@@ -3,54 +3,78 @@
   "pack_id": "rocko-ui-craft-skills",
   "pack_kind": "skill_pack",
   "name": "Rocko UI Craft Skills",
-  "version": "1.1.0",
-  "description": "Frontend craft, purposeful motion transitions, keyboard accessibility, layout hierarchy, and safe canvas UI workflows.",
+  "version": "2.0.0",
+  "description": "Production interface design and frontend craft covering OKLCH color systems, WCAG 2.2 accessibility, fluid typography, surface polish, purposeful motion, UX writing, and zero-jank Canvas UI.",
   "author": "aivrar",
   "license": "MIT",
   "recommended_apps": [],
   "skills": [
     {
       "name": "accessible-keyboard-and-focus",
-      "description": "Build keyboard-navigable interfaces with semantic controls, visible focus states, logical tab order, and accessible labeling.",
+      "description": "Design WCAG 2.2 keyboard navigation, roving tabindex, focus traps, ARIA live announcements, reduced motion, and 200 percent zoom resilience.",
       "file": "skills/accessible-keyboard-and-focus.md",
       "allowed_tools": []
     },
     {
       "name": "layout-spacing-and-hierarchy",
-      "description": "Establish clean spacing scales, optical alignment, typographic hierarchy, and responsive layouts without visual clutter.",
+      "description": "Establish disciplined 4 px and 8 px spacing rhythm, visual grouping, responsive grid structure, and translation and RTL headroom.",
       "file": "skills/layout-spacing-and-hierarchy.md",
       "allowed_tools": []
     },
     {
       "name": "purposeful-ui-transitions",
-      "description": "Design fast, tactile interface transitions using compositor-only properties, natural easing, interruptibility, and reduced-motion fallbacks.",
+      "description": "Choreograph fast, restrained UI transitions with exact durations, enter and exit easing, shared layout morphs, and gesture velocity.",
       "file": "skills/purposeful-ui-transitions.md",
       "allowed_tools": []
     },
     {
       "name": "zero-jank-canvas-ui-hygiene",
-      "description": "Keep local Canvas and web UI views fast, memory-safe, DOM-safe, and free of external dependencies or layout jank.",
+      "description": "Keep Canvas and rich dashboard interfaces at 60 FPS using compositor-only transforms, virtualized lists, and bounded resize handling.",
       "file": "skills/zero-jank-canvas-ui-hygiene.md",
       "allowed_tools": []
     },
     {
       "name": "animated-react-components-craft",
-      "description": "Integrate React Bits components on demand with license review, inspected props, accessible behavior, and reduced-motion support.",
+      "description": "Build and integrate animated React components on demand with clean licensing, hydration safety, and strict GPU layer discipline.",
       "file": "skills/animated-react-components-craft.md",
       "allowed_tools": []
     },
     {
       "name": "interactive-parallax-and-depth",
-      "description": "Create restrained depth effects using compositor-only transforms, clamped input, efficient updates, and reduced-motion fallbacks.",
+      "description": "Implement smooth pointer and scroll parallax depth layers with strict clamping, perspective control, and reduced-motion static fallbacks.",
       "file": "skills/interactive-parallax-and-depth.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "color-systems-oklch-and-contrast",
+      "description": "Construct perceptually uniform OKLCH color scales, semantic tokens, dark-mode surface elevation, and verified WCAG and APCA contrast.",
+      "file": "skills/color-systems-oklch-and-contrast.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "typography-scale-and-optical-polish",
+      "description": "Configure fluid modular type scales, readable line measure, tabular numerals, optical alignment, clean truncation, and proper punctuation.",
+      "file": "skills/typography-scale-and-optical-polish.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "surfaces-shadows-icons-and-states",
+      "description": "Polish UI surfaces with concentric border radii, layered elevation shadows, aligned SVG icon grids, and complete interactive component states.",
+      "file": "skills/surfaces-shadows-icons-and-states.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "interface-copy-forms-and-design-tokens",
+      "description": "Write concise action-oriented labels, constructive error recovery, safe destructive confirmations, inline form validation, and design token specs.",
+      "file": "skills/interface-copy-forms-and-design-tokens.md",
       "allowed_tools": []
     }
   ],
   "seasoning_receipt": {
     "mined_patterns": 0,
-    "curated_lessons": 9,
+    "curated_lessons": 20,
     "knowledge_records": 0,
-    "distilled_skills": 6,
+    "distilled_skills": 10,
     "redactions_applied": 0,
     "built_at": "2026-12-26T00:00:00+00:00"
   },
@@ -58,6 +82,6 @@
     "kind": "local",
     "repo_slug": null,
     "commit_sha": null,
-    "tag": "v1.1.0"
+    "tag": "v2.0.0"
   }
 }
