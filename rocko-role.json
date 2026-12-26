@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "pack_id": "rocko-ui-craft-skills",
+  "pack_kind": "skill_pack",
+  "name": "Rocko UI Craft Skills",
+  "version": "1.0.0",
+  "description": "Frontend craft, purposeful motion transitions, keyboard accessibility, layout hierarchy, and safe canvas UI workflows.",
+  "author": "aivrar",
+  "license": "MIT",
+  "recommended_apps": [],
+  "skills": [
+    {
+      "name": "accessible-keyboard-and-focus",
+      "description": "Build keyboard-navigable interfaces with semantic controls, visible focus states, logical tab order, and accessible labeling.",
+      "file": "skills/accessible-keyboard-and-focus.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "layout-spacing-and-hierarchy",
+      "description": "Establish clean spacing scales, optical alignment, typographic hierarchy, and responsive layouts without visual clutter.",
+      "file": "skills/layout-spacing-and-hierarchy.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "purposeful-ui-transitions",
+      "description": "Design fast, tactile interface transitions using compositor-only properties, natural easing, interruptibility, and reduced-motion fallbacks.",
+      "file": "skills/purposeful-ui-transitions.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "zero-jank-canvas-ui-hygiene",
+      "description": "Keep local Canvas and web UI views fast, memory-safe, DOM-safe, and free of external dependencies or layout jank.",
+      "file": "skills/zero-jank-canvas-ui-hygiene.md",
+      "allowed_tools": []
+    }
+  ],
+  "seasoning_receipt": {
+    "mined_patterns": 0,
+    "curated_lessons": 6,
+    "knowledge_records": 0,
+    "distilled_skills": 4,
+    "redactions_applied": 0,
+    "built_at": "2026-12-26T00:00:00+00:00"
+  },
+  "source": {
+    "kind": "local",
+    "repo_slug": null,
+    "commit_sha": null,
+    "tag": "v1.0.0"
+  }
+}
