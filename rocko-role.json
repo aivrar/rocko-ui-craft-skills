@@ -3,7 +3,7 @@
   "pack_id": "rocko-ui-craft-skills",
   "pack_kind": "skill_pack",
   "name": "Rocko UI Craft Skills",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Frontend craft, purposeful motion transitions, keyboard accessibility, layout hierarchy, and safe canvas UI workflows.",
   "author": "aivrar",
   "license": "MIT",
@@ -32,13 +32,25 @@
       "description": "Keep local Canvas and web UI views fast, memory-safe, DOM-safe, and free of external dependencies or layout jank.",
       "file": "skills/zero-jank-canvas-ui-hygiene.md",
       "allowed_tools": []
+    },
+    {
+      "name": "animated-react-components-craft",
+      "description": "Integrate React Bits components on demand with license review, inspected props, accessible behavior, and reduced-motion support.",
+      "file": "skills/animated-react-components-craft.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "interactive-parallax-and-depth",
+      "description": "Create restrained depth effects using compositor-only transforms, clamped input, efficient updates, and reduced-motion fallbacks.",
+      "file": "skills/interactive-parallax-and-depth.md",
+      "allowed_tools": []
     }
   ],
   "seasoning_receipt": {
     "mined_patterns": 0,
-    "curated_lessons": 6,
+    "curated_lessons": 9,
     "knowledge_records": 0,
-    "distilled_skills": 4,
+    "distilled_skills": 6,
     "redactions_applied": 0,
     "built_at": "2026-12-26T00:00:00+00:00"
   },
@@ -46,6 +58,6 @@
     "kind": "local",
     "repo_slug": null,
     "commit_sha": null,
-    "tag": "v1.0.0"
+    "tag": "v1.1.0"
   }
 }
