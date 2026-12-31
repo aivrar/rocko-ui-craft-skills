@@ -1,5 +1,7 @@
 # Rocko UI Craft Skills
 
+![Rocko UI Craft Skills](https://agentrocko.com/assets/skills/rocko-ui-craft-skills-hero.png)
+
 Version **2.0.0** · Author **aivrar** · **MIT** · 10 skills · 20 curated lessons
 
 Production interface design and frontend craft covering OKLCH color systems, WCAG 2.2 accessibility, fluid typography, surface polish, purposeful motion, UX writing, and zero-jank Canvas UI.
